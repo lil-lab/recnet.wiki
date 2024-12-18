@@ -8,4 +8,4 @@ We have several components in our system
 
 For setting up this locally, please refer to:
 - [Setup RecNet locally](https://github.com/lil-lab/recnet/wiki/Setup-RecNet-Locally)
-- [Setup RecNet-Api & DB locally]()
+- [Setup RecNet-Api & DB locally](https://github.com/lil-lab/recnet/wiki/Setup-RecNet%E2%80%90Api-&-Database-Locally)
