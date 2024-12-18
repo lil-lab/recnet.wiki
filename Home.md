@@ -24,3 +24,5 @@ The development of RecNet project is led by [Yoav Artzi](https://yoavartzi.com/)
 - [Prisma](https://www.prisma.io/)
 
 ## Docs
+
+- [Environment & Setup]()
