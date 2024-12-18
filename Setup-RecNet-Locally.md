@@ -30,7 +30,7 @@ cp .env.local.example .env.local
 
 Note that for `RECNET_API_ENDPOINT`, the port should match the port of the local backend server.
 
-3. Proceed to [Backend setup guide](/setup/setup_be) to setup backend server locally.
+3. Proceed to [Backend setup guide](https://github.com/lil-lab/recnet/wiki/Setup-RecNet%E2%80%90Api-&-Database-Locally) to setup backend server locally.
 
 4. Start the development server using nx command
 
