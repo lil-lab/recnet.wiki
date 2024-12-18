@@ -7,5 +7,5 @@ We have several components in our system
 - PostgreSQL
 
 For setting up this locally, please refer to:
-- [Setup RecNet locally](/Setup-RecNet-Locally)
+- [Setup RecNet locally](https://github.com/lil-lab/recnet/wiki/Setup-RecNet-Locally)
 - [Setup RecNet-Api & DB locally]()
