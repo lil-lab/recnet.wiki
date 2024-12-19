@@ -4,6 +4,7 @@ Recnet-api is a backend API service for [Recnet](https://www.recnet.io/). Powere
 
 ## Requirements
 
+- pnpm < 9
 - node >= 18
 - PostgreSQL 16
 
