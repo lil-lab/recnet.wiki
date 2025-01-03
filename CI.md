@@ -1,3 +1,0 @@
-To be continued...
-
-Will talk about the ci pipeline and deployment.
