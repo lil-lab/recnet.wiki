@@ -1,5 +1,3 @@
-# Environment
-
 We have several components in our system
 
 - RecNet (Web app powered by Next.js)
