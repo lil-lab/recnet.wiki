@@ -23,19 +23,7 @@ The development of RecNet project is led by [Yoav Artzi](https://yoavartzi.com/)
 - [Nestjs](https://nestjs.com/)
 - [Prisma](https://www.prisma.io/)
 
-## Docs
+## Other links
 
-- [Environment & Setup](https://github.com/lil-lab/recnet/wiki/Environment-&-Setup)
-- General Concepts
-  - [Authentication](https://github.com/lil-lab/recnet/wiki/Authentication)
-  - [CI & Workflow](https://github.com/lil-lab/recnet/wiki/CI)
-  - [Monorepo](https://github.com/lil-lab/recnet/wiki/Monorepo)
-- RecNet
-  - [File-structure](https://github.com/lil-lab/recnet/wiki/RecNet-File-Structure)
-  - [Trpc](https://github.com/lil-lab/recnet/wiki/Trpc)
-- RecNet-Api
-- Others
-  - [Scripts](https://github.com/lil-lab/recnet/wiki/Scripts)
-  - [Api docs](https://api.recnet.io/api)
+- [Api docs](https://api.recnet.io/api)
 
-## How-to
