@@ -14,3 +14,5 @@ The "cutoff" and "time" are the core concept of RecNet. To ensure consistency ac
 
 ## `recnet-jwt`
 
+Just like what we discuss in [Authentication Wiki](https://github.com/lil-lab/recnet/wiki/Authentication), we have different JWTs such as "Firebase JWT" and "RecNet JWT". This package define these two types of JWTs and is mainly used by `recnet-api` to verify/validate JWTs at backend.
+
